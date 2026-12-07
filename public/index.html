@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Fresher-friendly jobs across Indian cities, deduplicated and normalized.">
+    <title>Fresher Job Feed</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Fresher job feed</p>
+        <h1>Find your first role.</h1>
+        <p class="lede">Fresher-friendly openings from the latest feed, deduplicated and city-normalized.</p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="controls" aria-label="Filter jobs">
+        <div class="field">
+          <label for="search">Search</label>
+          <input id="search" type="search" placeholder="Role or company" autocomplete="off">
+        </div>
+
+        <div class="field">
+          <label for="city">City</label>
+          <select id="city">
+            <option value="">All Cities</option>
+          </select>
+        </div>
+
+        <div class="field experience-field">
+          <span class="field-label" id="experience-label">Experience</span>
+          <div class="segmented" role="radiogroup" aria-labelledby="experience-label">
+            <label class="segment">
+              <input type="radio" name="experience" value="fresher" checked>
+              <span>Fresher</span>
+            </label>
+            <label class="segment">
+              <input type="radio" name="experience" value="experienced">
+              <span>Experienced</span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <div class="results-bar">
+        <p id="result-count" aria-live="polite">Loading jobs…</p>
+      </div>
+
+      <section id="jobs" class="jobs" aria-label="Job results"></section>
+
+      <p id="empty" class="empty" hidden>
+        No jobs match these filters.
+        <button id="clear" type="button">Clear filters</button>
+      </p>
+    </main>
+
+    <footer class="wrap footer">
+      <p>Data from <code>data/jobs.json</code> · <a href="./jobs.json">Static feed JSON</a></p>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,2312 @@
+[
+  {
+    "id": "J012",
+    "title": "Business Development Associate",
+    "company": "Pixel Foods",
+    "city": "Gurugram",
+    "experience": "5+ years",
+    "posted_on": "2026-11-30",
+    "url": "https://jobs.example.com/12",
+    "fresher": false
+  },
+  {
+    "id": "J051",
+    "title": "Associate Product Manager",
+    "company": "Orbit Retail",
+    "city": "Gurugram",
+    "experience": "Internship",
+    "posted_on": "2026-11-30",
+    "url": "https://jobs.example.com/51",
+    "fresher": true
+  },
+  {
+    "id": "J063",
+    "title": "Frontend Developer",
+    "company": "Kite Finance",
+    "city": "Mumbai",
+    "experience": "2+ years",
+    "posted_on": "2026-11-30",
+    "url": "https://jobs.example.com/63",
+    "fresher": false
+  },
+  {
+    "id": "J068",
+    "title": "Graphic Designer Intern",
+    "company": "Lotus Health",
+    "city": "Mumbai",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-30",
+    "url": "https://jobs.example.com/68",
+    "fresher": true
+  },
+  {
+    "id": "J131",
+    "title": "Software Engineer Intern",
+    "company": "Kite Finance",
+    "city": "Mumbai",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-30",
+    "url": "https://jobs.example.com/131",
+    "fresher": false
+  },
+  {
+    "id": "J191",
+    "title": "Business Development Associate",
+    "company": "Acme Labs",
+    "city": "Mumbai",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-30",
+    "url": "https://jobs.example.com/191",
+    "fresher": true
+  },
+  {
+    "id": "J293",
+    "title": "Senior Software Engineer",
+    "company": "Pixel Foods",
+    "city": "Pune",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-30",
+    "url": "https://jobs.example.com/293",
+    "fresher": true
+  },
+  {
+    "id": "J015",
+    "title": "Backend Engineer",
+    "company": "Pixel Foods",
+    "city": "New Delhi",
+    "experience": "Fresher",
+    "posted_on": "2026-11-29",
+    "url": "https://jobs.example.com/15",
+    "fresher": true
+  },
+  {
+    "id": "J025",
+    "title": "Graphic Designer Intern",
+    "company": "Kite Finance",
+    "city": "Pune",
+    "experience": "Internship",
+    "posted_on": "2026-11-29",
+    "url": "https://jobs.example.com/25",
+    "fresher": true
+  },
+  {
+    "id": "J078",
+    "title": "Frontend Developer",
+    "company": "Saffron Media",
+    "city": "New Delhi",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-29",
+    "url": "https://jobs.example.com/78",
+    "fresher": false
+  },
+  {
+    "id": "J082",
+    "title": "Backend Engineer",
+    "company": "Orbit Retail",
+    "city": "Pune",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-29",
+    "url": "https://jobs.example.com/82",
+    "fresher": true
+  },
+  {
+    "id": "J117",
+    "title": "Associate Product Manager",
+    "company": "Orbit Retail",
+    "city": "Mumbai",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-29",
+    "url": "https://jobs.example.com/117",
+    "fresher": true
+  },
+  {
+    "id": "J119",
+    "title": "Graphic Designer Intern",
+    "company": "Orbit Retail",
+    "city": "Pune",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-29",
+    "url": "https://jobs.example.com/119",
+    "fresher": true
+  },
+  {
+    "id": "J145",
+    "title": "Sales Executive",
+    "company": "Nimbus Tech",
+    "city": "Hyderabad",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-29",
+    "url": "https://jobs.example.com/145",
+    "fresher": true
+  },
+  {
+    "id": "J205",
+    "title": "Frontend Developer",
+    "company": "Lotus Health",
+    "city": "Gurugram",
+    "experience": "Fresher",
+    "posted_on": "2026-11-29",
+    "url": "https://jobs.example.com/205",
+    "fresher": true
+  },
+  {
+    "id": "J253",
+    "title": "Marketing Intern",
+    "company": "Pixel Foods",
+    "city": "Gurugram",
+    "experience": "Fresher",
+    "posted_on": "2026-11-29",
+    "url": "https://jobs.example.com/253",
+    "fresher": true
+  },
+  {
+    "id": "J278",
+    "title": "Software Engineer Intern",
+    "company": "Acme Labs",
+    "city": "Mumbai",
+    "experience": "Internship",
+    "posted_on": "2026-11-29",
+    "url": "https://jobs.example.com/278",
+    "fresher": true
+  },
+  {
+    "id": "J011",
+    "title": "Business Development Associate",
+    "company": "Pixel Foods",
+    "city": "Mumbai",
+    "experience": "Fresher",
+    "posted_on": "2026-11-28",
+    "url": "https://jobs.example.com/11",
+    "fresher": true
+  },
+  {
+    "id": "J028",
+    "title": "Software Engineer Intern",
+    "company": "Acme Labs",
+    "city": "New Delhi",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-28",
+    "url": "https://jobs.example.com/28",
+    "fresher": true
+  },
+  {
+    "id": "J036",
+    "title": "Backend Engineer",
+    "company": "Quanta AI",
+    "city": "New Delhi",
+    "experience": "2+ years",
+    "posted_on": "2026-11-28",
+    "url": "https://jobs.example.com/36",
+    "fresher": false
+  },
+  {
+    "id": "J041",
+    "title": "Data Analyst",
+    "company": "Pixel Foods",
+    "city": "Mumbai",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-28",
+    "url": "https://jobs.example.com/41",
+    "fresher": false
+  },
+  {
+    "id": "J077",
+    "title": "Senior Software Engineer",
+    "company": "Saffron Media",
+    "city": "Mumbai",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-28",
+    "url": "https://jobs.example.com/77",
+    "fresher": true
+  },
+  {
+    "id": "J094",
+    "title": "Marketing Intern",
+    "company": "Quanta AI",
+    "city": "New Delhi",
+    "experience": "5+ years",
+    "posted_on": "2026-11-28",
+    "url": "https://jobs.example.com/94",
+    "fresher": false
+  },
+  {
+    "id": "J095",
+    "title": "Graphic Designer Intern",
+    "company": "Quanta AI",
+    "city": "Pune",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-28",
+    "url": "https://jobs.example.com/95",
+    "fresher": true
+  },
+  {
+    "id": "J120",
+    "title": "Frontend Developer",
+    "company": "Acme Labs",
+    "city": "Mumbai",
+    "experience": "Internship",
+    "posted_on": "2026-11-28",
+    "url": "https://jobs.example.com/120",
+    "fresher": true
+  },
+  {
+    "id": "J177",
+    "title": "Frontend Developer",
+    "company": "Kite Finance",
+    "city": "Remote",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-28",
+    "url": "https://jobs.example.com/177",
+    "fresher": true
+  },
+  {
+    "id": "J282",
+    "title": "Backend Engineer",
+    "company": "Nimbus Tech",
+    "city": "Mumbai",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-28",
+    "url": "https://jobs.example.com/282",
+    "fresher": true
+  },
+  {
+    "id": "J004",
+    "title": "Associate Product Manager",
+    "company": "Pixel Foods",
+    "city": "Mumbai",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-27",
+    "url": "https://jobs.example.com/4",
+    "fresher": false
+  },
+  {
+    "id": "J044",
+    "title": "Graphic Designer Intern",
+    "company": "Pixel Foods",
+    "city": "Remote",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-27",
+    "url": "https://jobs.example.com/44",
+    "fresher": true
+  },
+  {
+    "id": "J053",
+    "title": "Software Engineer Intern",
+    "company": "Lotus Health",
+    "city": "Pune",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-27",
+    "url": "https://jobs.example.com/53",
+    "fresher": true
+  },
+  {
+    "id": "J075",
+    "title": "Business Development Associate",
+    "company": "Acme Labs",
+    "city": "Bengaluru",
+    "experience": "Fresher",
+    "posted_on": "2026-11-27",
+    "url": "https://jobs.example.com/75",
+    "fresher": true
+  },
+  {
+    "id": "J079",
+    "title": "Senior Software Engineer",
+    "company": "Saffron Media",
+    "city": "New Delhi",
+    "experience": "2+ years",
+    "posted_on": "2026-11-27",
+    "url": "https://jobs.example.com/79",
+    "fresher": false
+  },
+  {
+    "id": "J115",
+    "title": "Frontend Developer",
+    "company": "Kite Finance",
+    "city": "Hyderabad",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-27",
+    "url": "https://jobs.example.com/115",
+    "fresher": true
+  },
+  {
+    "id": "J116",
+    "title": "Associate Product Manager",
+    "company": "Quanta AI",
+    "city": "Gurugram",
+    "experience": "Internship",
+    "posted_on": "2026-11-27",
+    "url": "https://jobs.example.com/116",
+    "fresher": true
+  },
+  {
+    "id": "J231",
+    "title": "Associate Product Manager",
+    "company": "Nimbus Tech",
+    "city": "Gurugram",
+    "experience": "2+ years",
+    "posted_on": "2026-11-27",
+    "url": "https://jobs.example.com/231",
+    "fresher": false
+  },
+  {
+    "id": "J019",
+    "title": "Graphic Designer Intern",
+    "company": "Pixel Foods",
+    "city": "Gurugram",
+    "experience": "Internship",
+    "posted_on": "2026-11-26",
+    "url": "https://jobs.example.com/19",
+    "fresher": true
+  },
+  {
+    "id": "J059",
+    "title": "Marketing Intern",
+    "company": "Lotus Health",
+    "city": "Remote",
+    "experience": "5+ years",
+    "posted_on": "2026-11-26",
+    "url": "https://jobs.example.com/59",
+    "fresher": false
+  },
+  {
+    "id": "J065",
+    "title": "Backend Engineer",
+    "company": "Orbit Retail",
+    "city": "New Delhi",
+    "experience": "5+ years",
+    "posted_on": "2026-11-26",
+    "url": "https://jobs.example.com/65",
+    "fresher": false
+  },
+  {
+    "id": "J071",
+    "title": "Graphic Designer Intern",
+    "company": "Orbit Retail",
+    "city": "Mumbai",
+    "experience": "Fresher",
+    "posted_on": "2026-11-26",
+    "url": "https://jobs.example.com/71",
+    "fresher": true
+  },
+  {
+    "id": "J167",
+    "title": "Data Analyst",
+    "company": "Quanta AI",
+    "city": "Gurugram",
+    "experience": "Internship",
+    "posted_on": "2026-11-26",
+    "url": "https://jobs.example.com/167",
+    "fresher": true
+  },
+  {
+    "id": "J203",
+    "title": "Data Analyst",
+    "company": "Lotus Health",
+    "city": "Bengaluru",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-26",
+    "url": "https://jobs.example.com/203",
+    "fresher": true
+  },
+  {
+    "id": "J247",
+    "title": "Backend Engineer",
+    "company": "Quanta AI",
+    "city": "Pune",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-26",
+    "url": "https://jobs.example.com/247",
+    "fresher": true
+  },
+  {
+    "id": "J258",
+    "title": "Software Engineer Intern",
+    "company": "Quanta AI",
+    "city": "Bengaluru",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-26",
+    "url": "https://jobs.example.com/258",
+    "fresher": true
+  },
+  {
+    "id": "J260",
+    "title": "Backend Engineer",
+    "company": "Lotus Health",
+    "city": "New Delhi",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-26",
+    "url": "https://jobs.example.com/260",
+    "fresher": true
+  },
+  {
+    "id": "J027",
+    "title": "Marketing Intern",
+    "company": "Quanta AI",
+    "city": "Hyderabad",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-25",
+    "url": "https://jobs.example.com/27",
+    "fresher": false
+  },
+  {
+    "id": "J038",
+    "title": "Associate Product Manager",
+    "company": "Lotus Health",
+    "city": "Mumbai",
+    "experience": "5+ years",
+    "posted_on": "2026-11-25",
+    "url": "https://jobs.example.com/38",
+    "fresher": false
+  },
+  {
+    "id": "J042",
+    "title": "Associate Product Manager",
+    "company": "Orbit Retail",
+    "city": "Pune",
+    "experience": "Internship",
+    "posted_on": "2026-11-25",
+    "url": "https://jobs.example.com/42",
+    "fresher": true
+  },
+  {
+    "id": "J087",
+    "title": "Senior Software Engineer",
+    "company": "Orbit Retail",
+    "city": "Remote",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-25",
+    "url": "https://jobs.example.com/87",
+    "fresher": true
+  },
+  {
+    "id": "J109",
+    "title": "Graphic Designer Intern",
+    "company": "Acme Labs",
+    "city": "Hyderabad",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-25",
+    "url": "https://jobs.example.com/109",
+    "fresher": true
+  },
+  {
+    "id": "J152",
+    "title": "Backend Engineer",
+    "company": "Saffron Media",
+    "city": "Hyderabad",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-25",
+    "url": "https://jobs.example.com/152",
+    "fresher": true
+  },
+  {
+    "id": "J181",
+    "title": "Software Engineer Intern",
+    "company": "Lotus Health",
+    "city": "Gurugram",
+    "experience": "2+ years",
+    "posted_on": "2026-11-25",
+    "url": "https://jobs.example.com/181",
+    "fresher": false
+  },
+  {
+    "id": "J246",
+    "title": "Frontend Developer",
+    "company": "Acme Labs",
+    "city": "New Delhi",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-25",
+    "url": "https://jobs.example.com/246",
+    "fresher": true
+  },
+  {
+    "id": "J284",
+    "title": "Senior Software Engineer",
+    "company": "Acme Labs",
+    "city": "Remote",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-25",
+    "url": "https://jobs.example.com/284",
+    "fresher": false
+  },
+  {
+    "id": "J014",
+    "title": "Senior Software Engineer",
+    "company": "Saffron Media",
+    "city": "Hyderabad",
+    "experience": "Internship",
+    "posted_on": "2026-11-24",
+    "url": "https://jobs.example.com/14",
+    "fresher": true
+  },
+  {
+    "id": "J047",
+    "title": "Business Development Associate",
+    "company": "Pixel Foods",
+    "city": "Hyderabad",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-24",
+    "url": "https://jobs.example.com/47",
+    "fresher": true
+  },
+  {
+    "id": "J085",
+    "title": "Graphic Designer Intern",
+    "company": "Saffron Media",
+    "city": "Pune",
+    "experience": "Fresher",
+    "posted_on": "2026-11-24",
+    "url": "https://jobs.example.com/85",
+    "fresher": true
+  },
+  {
+    "id": "J179",
+    "title": "Graphic Designer Intern",
+    "company": "Saffron Media",
+    "city": "Mumbai",
+    "experience": "Fresher",
+    "posted_on": "2026-11-24",
+    "url": "https://jobs.example.com/179",
+    "fresher": true
+  },
+  {
+    "id": "J184",
+    "title": "Software Engineer Intern",
+    "company": "Lotus Health",
+    "city": "New Delhi",
+    "experience": "5+ years",
+    "posted_on": "2026-11-24",
+    "url": "https://jobs.example.com/184",
+    "fresher": false
+  },
+  {
+    "id": "J194",
+    "title": "Graphic Designer Intern",
+    "company": "Pixel Foods",
+    "city": "Mumbai",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-24",
+    "url": "https://jobs.example.com/194",
+    "fresher": true
+  },
+  {
+    "id": "J251",
+    "title": "Business Development Associate",
+    "company": "Lotus Health",
+    "city": "Hyderabad",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-24",
+    "url": "https://jobs.example.com/251",
+    "fresher": true
+  },
+  {
+    "id": "J266",
+    "title": "Sales Executive",
+    "company": "Pixel Foods",
+    "city": "Remote",
+    "experience": "2+ years",
+    "posted_on": "2026-11-24",
+    "url": "https://jobs.example.com/266",
+    "fresher": false
+  },
+  {
+    "id": "J048",
+    "title": "Business Development Associate",
+    "company": "Kite Finance",
+    "city": "Mumbai",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-23",
+    "url": "https://jobs.example.com/48",
+    "fresher": true
+  },
+  {
+    "id": "J072",
+    "title": "Business Development Associate",
+    "company": "Quanta AI",
+    "city": "Bengaluru",
+    "experience": "Internship",
+    "posted_on": "2026-11-23",
+    "url": "https://jobs.example.com/72",
+    "fresher": true
+  },
+  {
+    "id": "J148",
+    "title": "Sales Executive",
+    "company": "Kite Finance",
+    "city": "Pune",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-23",
+    "url": "https://jobs.example.com/148",
+    "fresher": true
+  },
+  {
+    "id": "J187",
+    "title": "Frontend Developer",
+    "company": "Kite Finance",
+    "city": "Bengaluru",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-23",
+    "url": "https://jobs.example.com/187",
+    "fresher": true
+  },
+  {
+    "id": "J255",
+    "title": "Backend Engineer",
+    "company": "Nimbus Tech",
+    "city": "Pune",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-23",
+    "url": "https://jobs.example.com/255",
+    "fresher": false
+  },
+  {
+    "id": "J261",
+    "title": "Associate Product Manager",
+    "company": "Acme Labs",
+    "city": "Pune",
+    "experience": "Internship",
+    "posted_on": "2026-11-23",
+    "url": "https://jobs.example.com/261",
+    "fresher": true
+  },
+  {
+    "id": "J001",
+    "title": "Frontend Developer",
+    "company": "Quanta AI",
+    "city": "Bengaluru",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-22",
+    "url": "https://jobs.example.com/1",
+    "fresher": true
+  },
+  {
+    "id": "J080",
+    "title": "Graphic Designer Intern",
+    "company": "Kite Finance",
+    "city": "Hyderabad",
+    "experience": "2+ years",
+    "posted_on": "2026-11-22",
+    "url": "https://jobs.example.com/80",
+    "fresher": false
+  },
+  {
+    "id": "J295",
+    "title": "Data Analyst",
+    "company": "Acme Labs",
+    "city": "Gurugram",
+    "experience": "5+ years",
+    "posted_on": "2026-11-22",
+    "url": "https://jobs.example.com/295",
+    "fresher": false
+  },
+  {
+    "id": "J005",
+    "title": "Graphic Designer Intern",
+    "company": "Kite Finance",
+    "city": "New Delhi",
+    "experience": "Fresher",
+    "posted_on": "2026-11-21",
+    "url": "https://jobs.example.com/5",
+    "fresher": true
+  },
+  {
+    "id": "J023",
+    "title": "Backend Engineer",
+    "company": "Quanta AI",
+    "city": "Bengaluru",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-21",
+    "url": "https://jobs.example.com/23",
+    "fresher": true
+  },
+  {
+    "id": "J134",
+    "title": "Backend Engineer",
+    "company": "Lotus Health",
+    "city": "Bengaluru",
+    "experience": "Internship",
+    "posted_on": "2026-11-21",
+    "url": "https://jobs.example.com/134",
+    "fresher": true
+  },
+  {
+    "id": "J159",
+    "title": "Associate Product Manager",
+    "company": "Pixel Foods",
+    "city": "Remote",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-21",
+    "url": "https://jobs.example.com/159",
+    "fresher": false
+  },
+  {
+    "id": "J220",
+    "title": "Marketing Intern",
+    "company": "Lotus Health",
+    "city": "Mumbai",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-21",
+    "url": "https://jobs.example.com/220",
+    "fresher": true
+  },
+  {
+    "id": "J236",
+    "title": "Sales Executive",
+    "company": "Quanta AI",
+    "city": "New Delhi",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-21",
+    "url": "https://jobs.example.com/236",
+    "fresher": false
+  },
+  {
+    "id": "J013",
+    "title": "Sales Executive",
+    "company": "Acme Labs",
+    "city": "Hyderabad",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-20",
+    "url": "https://jobs.example.com/13",
+    "fresher": true
+  },
+  {
+    "id": "J040",
+    "title": "Associate Product Manager",
+    "company": "Acme Labs",
+    "city": "Gurugram",
+    "experience": "Fresher",
+    "posted_on": "2026-11-20",
+    "url": "https://jobs.example.com/40",
+    "fresher": true
+  },
+  {
+    "id": "J153",
+    "title": "Data Analyst",
+    "company": "Acme Labs",
+    "city": "Mumbai",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-20",
+    "url": "https://jobs.example.com/153",
+    "fresher": true
+  },
+  {
+    "id": "J170",
+    "title": "Business Development Associate",
+    "company": "Nimbus Tech",
+    "city": "Hyderabad",
+    "experience": "2+ years",
+    "posted_on": "2026-11-20",
+    "url": "https://jobs.example.com/170",
+    "fresher": false
+  },
+  {
+    "id": "J228",
+    "title": "Software Engineer Intern",
+    "company": "Kite Finance",
+    "city": "Bengaluru",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-20",
+    "url": "https://jobs.example.com/228",
+    "fresher": true
+  },
+  {
+    "id": "J237",
+    "title": "Data Analyst",
+    "company": "Orbit Retail",
+    "city": "Remote",
+    "experience": "2+ years",
+    "posted_on": "2026-11-20",
+    "url": "https://jobs.example.com/237",
+    "fresher": false
+  },
+  {
+    "id": "J238",
+    "title": "Software Engineer Intern",
+    "company": "Lotus Health",
+    "city": "Mumbai",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-20",
+    "url": "https://jobs.example.com/238",
+    "fresher": true
+  },
+  {
+    "id": "J245",
+    "title": "Business Development Associate",
+    "company": "Pixel Foods",
+    "city": "Pune",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-20",
+    "url": "https://jobs.example.com/245",
+    "fresher": true
+  },
+  {
+    "id": "J262",
+    "title": "Senior Software Engineer",
+    "company": "Acme Labs",
+    "city": "Gurugram",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-20",
+    "url": "https://jobs.example.com/262",
+    "fresher": true
+  },
+  {
+    "id": "J002",
+    "title": "Senior Software Engineer",
+    "company": "Orbit Retail",
+    "city": "New Delhi",
+    "experience": "Fresher",
+    "posted_on": "2026-11-19",
+    "url": "https://jobs.example.com/2",
+    "fresher": true
+  },
+  {
+    "id": "J010",
+    "title": "Data Analyst",
+    "company": "Lotus Health",
+    "city": "Remote",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-19",
+    "url": "https://jobs.example.com/10",
+    "fresher": false
+  },
+  {
+    "id": "J037",
+    "title": "Senior Software Engineer",
+    "company": "Nimbus Tech",
+    "city": "Bengaluru",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-19",
+    "url": "https://jobs.example.com/37",
+    "fresher": true
+  },
+  {
+    "id": "J064",
+    "title": "Backend Engineer",
+    "company": "Kite Finance",
+    "city": "Bengaluru",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-19",
+    "url": "https://jobs.example.com/64",
+    "fresher": true
+  },
+  {
+    "id": "J070",
+    "title": "Marketing Intern",
+    "company": "Kite Finance",
+    "city": "Mumbai",
+    "experience": "Fresher",
+    "posted_on": "2026-11-19",
+    "url": "https://jobs.example.com/70",
+    "fresher": true
+  },
+  {
+    "id": "J093",
+    "title": "Marketing Intern",
+    "company": "Kite Finance",
+    "city": "Gurugram",
+    "experience": "Fresher",
+    "posted_on": "2026-11-19",
+    "url": "https://jobs.example.com/93",
+    "fresher": true
+  },
+  {
+    "id": "J142",
+    "title": "Frontend Developer",
+    "company": "Kite Finance",
+    "city": "Pune",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-19",
+    "url": "https://jobs.example.com/142",
+    "fresher": true
+  },
+  {
+    "id": "J062",
+    "title": "Graphic Designer Intern",
+    "company": "Quanta AI",
+    "city": "Gurugram",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-18",
+    "url": "https://jobs.example.com/62",
+    "fresher": true
+  },
+  {
+    "id": "J074",
+    "title": "Sales Executive",
+    "company": "Quanta AI",
+    "city": "Bengaluru",
+    "experience": "5+ years",
+    "posted_on": "2026-11-18",
+    "url": "https://jobs.example.com/74",
+    "fresher": false
+  },
+  {
+    "id": "J135",
+    "title": "Graphic Designer Intern",
+    "company": "Nimbus Tech",
+    "city": "Remote",
+    "experience": "Fresher",
+    "posted_on": "2026-11-18",
+    "url": "https://jobs.example.com/135",
+    "fresher": true
+  },
+  {
+    "id": "J174",
+    "title": "Senior Software Engineer",
+    "company": "Nimbus Tech",
+    "city": "Hyderabad",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-18",
+    "url": "https://jobs.example.com/174",
+    "fresher": false
+  },
+  {
+    "id": "J185",
+    "title": "Associate Product Manager",
+    "company": "Lotus Health",
+    "city": "Gurugram",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-18",
+    "url": "https://jobs.example.com/185",
+    "fresher": false
+  },
+  {
+    "id": "J249",
+    "title": "Marketing Intern",
+    "company": "Acme Labs",
+    "city": "Mumbai",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-18",
+    "url": "https://jobs.example.com/249",
+    "fresher": true
+  },
+  {
+    "id": "J017",
+    "title": "Associate Product Manager",
+    "company": "Quanta AI",
+    "city": "Bengaluru",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-17",
+    "url": "https://jobs.example.com/17",
+    "fresher": false
+  },
+  {
+    "id": "J030",
+    "title": "Marketing Intern",
+    "company": "Quanta AI",
+    "city": "Bengaluru",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-17",
+    "url": "https://jobs.example.com/30",
+    "fresher": true
+  },
+  {
+    "id": "J108",
+    "title": "Graphic Designer Intern",
+    "company": "Nimbus Tech",
+    "city": "Gurugram",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-17",
+    "url": "https://jobs.example.com/108",
+    "fresher": true
+  },
+  {
+    "id": "J196",
+    "title": "Frontend Developer",
+    "company": "Orbit Retail",
+    "city": "Mumbai",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-17",
+    "url": "https://jobs.example.com/196",
+    "fresher": false
+  },
+  {
+    "id": "J212",
+    "title": "Marketing Intern",
+    "company": "Lotus Health",
+    "city": "New Delhi",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-17",
+    "url": "https://jobs.example.com/212",
+    "fresher": true
+  },
+  {
+    "id": "J240",
+    "title": "Associate Product Manager",
+    "company": "Acme Labs",
+    "city": "Remote",
+    "experience": "Internship",
+    "posted_on": "2026-11-17",
+    "url": "https://jobs.example.com/240",
+    "fresher": true
+  },
+  {
+    "id": "J242",
+    "title": "Senior Software Engineer",
+    "company": "Nimbus Tech",
+    "city": "New Delhi",
+    "experience": "5+ years",
+    "posted_on": "2026-11-17",
+    "url": "https://jobs.example.com/242",
+    "fresher": false
+  },
+  {
+    "id": "J287",
+    "title": "Frontend Developer",
+    "company": "Lotus Health",
+    "city": "Pune",
+    "experience": "2+ years",
+    "posted_on": "2026-11-17",
+    "url": "https://jobs.example.com/287",
+    "fresher": false
+  },
+  {
+    "id": "J006",
+    "title": "Data Analyst",
+    "company": "Acme Labs",
+    "city": "New Delhi",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-16",
+    "url": "https://jobs.example.com/6",
+    "fresher": true
+  },
+  {
+    "id": "J009",
+    "title": "Business Development Associate",
+    "company": "Saffron Media",
+    "city": "Gurugram",
+    "experience": "Fresher",
+    "posted_on": "2026-11-16",
+    "url": "https://jobs.example.com/9",
+    "fresher": true
+  },
+  {
+    "id": "J091",
+    "title": "Frontend Developer",
+    "company": "Pixel Foods",
+    "city": "New Delhi",
+    "experience": "5+ years",
+    "posted_on": "2026-11-16",
+    "url": "https://jobs.example.com/91",
+    "fresher": false
+  },
+  {
+    "id": "J107",
+    "title": "Data Analyst",
+    "company": "Orbit Retail",
+    "city": "Mumbai",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-16",
+    "url": "https://jobs.example.com/107",
+    "fresher": true
+  },
+  {
+    "id": "J199",
+    "title": "Senior Software Engineer",
+    "company": "Kite Finance",
+    "city": "Bengaluru",
+    "experience": "2+ years",
+    "posted_on": "2026-11-16",
+    "url": "https://jobs.example.com/199",
+    "fresher": false
+  },
+  {
+    "id": "J035",
+    "title": "Business Development Associate",
+    "company": "Saffron Media",
+    "city": "Mumbai",
+    "experience": "Fresher",
+    "posted_on": "2026-11-15",
+    "url": "https://jobs.example.com/35",
+    "fresher": true
+  },
+  {
+    "id": "J067",
+    "title": "Backend Engineer",
+    "company": "Acme Labs",
+    "city": "New Delhi",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-15",
+    "url": "https://jobs.example.com/67",
+    "fresher": true
+  },
+  {
+    "id": "J089",
+    "title": "Business Development Associate",
+    "company": "Acme Labs",
+    "city": "Gurugram",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-15",
+    "url": "https://jobs.example.com/89",
+    "fresher": true
+  },
+  {
+    "id": "J132",
+    "title": "Associate Product Manager",
+    "company": "Nimbus Tech",
+    "city": "Bengaluru",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-15",
+    "url": "https://jobs.example.com/132",
+    "fresher": true
+  },
+  {
+    "id": "J226",
+    "title": "Software Engineer Intern",
+    "company": "Orbit Retail",
+    "city": "Pune",
+    "experience": "2+ years",
+    "posted_on": "2026-11-15",
+    "url": "https://jobs.example.com/226",
+    "fresher": false
+  },
+  {
+    "id": "J276",
+    "title": "Senior Software Engineer",
+    "company": "Acme Labs",
+    "city": "New Delhi",
+    "experience": "Internship",
+    "posted_on": "2026-11-15",
+    "url": "https://jobs.example.com/276",
+    "fresher": true
+  },
+  {
+    "id": "J021",
+    "title": "Backend Engineer",
+    "company": "Saffron Media",
+    "city": "Gurugram",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-14",
+    "url": "https://jobs.example.com/21",
+    "fresher": true
+  },
+  {
+    "id": "J026",
+    "title": "Software Engineer Intern",
+    "company": "Orbit Retail",
+    "city": "Mumbai",
+    "experience": "Internship",
+    "posted_on": "2026-11-14",
+    "url": "https://jobs.example.com/26",
+    "fresher": true
+  },
+  {
+    "id": "J103",
+    "title": "Graphic Designer Intern",
+    "company": "Orbit Retail",
+    "city": "Hyderabad",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-14",
+    "url": "https://jobs.example.com/103",
+    "fresher": true
+  },
+  {
+    "id": "J130",
+    "title": "Associate Product Manager",
+    "company": "Acme Labs",
+    "city": "Mumbai",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-14",
+    "url": "https://jobs.example.com/130",
+    "fresher": false
+  },
+  {
+    "id": "J189",
+    "title": "Associate Product Manager",
+    "company": "Quanta AI",
+    "city": "New Delhi",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-14",
+    "url": "https://jobs.example.com/189",
+    "fresher": true
+  },
+  {
+    "id": "J197",
+    "title": "Marketing Intern",
+    "company": "Pixel Foods",
+    "city": "Hyderabad",
+    "experience": "Internship",
+    "posted_on": "2026-11-14",
+    "url": "https://jobs.example.com/197",
+    "fresher": true
+  },
+  {
+    "id": "J208",
+    "title": "Associate Product Manager",
+    "company": "Pixel Foods",
+    "city": "Bengaluru",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-14",
+    "url": "https://jobs.example.com/208",
+    "fresher": false
+  },
+  {
+    "id": "J215",
+    "title": "Business Development Associate",
+    "company": "Saffron Media",
+    "city": "Hyderabad",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-14",
+    "url": "https://jobs.example.com/215",
+    "fresher": true
+  },
+  {
+    "id": "J250",
+    "title": "Software Engineer Intern",
+    "company": "Acme Labs",
+    "city": "Bengaluru",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-14",
+    "url": "https://jobs.example.com/250",
+    "fresher": true
+  },
+  {
+    "id": "J275",
+    "title": "Graphic Designer Intern",
+    "company": "Nimbus Tech",
+    "city": "Hyderabad",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-14",
+    "url": "https://jobs.example.com/275",
+    "fresher": true
+  },
+  {
+    "id": "J285",
+    "title": "Marketing Intern",
+    "company": "Orbit Retail",
+    "city": "Pune",
+    "experience": "5+ years",
+    "posted_on": "2026-11-14",
+    "url": "https://jobs.example.com/285",
+    "fresher": false
+  },
+  {
+    "id": "J083",
+    "title": "Frontend Developer",
+    "company": "Quanta AI",
+    "city": "Gurugram",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-13",
+    "url": "https://jobs.example.com/83",
+    "fresher": true
+  },
+  {
+    "id": "J114",
+    "title": "Marketing Intern",
+    "company": "Kite Finance",
+    "city": "Hyderabad",
+    "experience": "Fresher",
+    "posted_on": "2026-11-13",
+    "url": "https://jobs.example.com/114",
+    "fresher": true
+  },
+  {
+    "id": "J122",
+    "title": "Software Engineer Intern",
+    "company": "Orbit Retail",
+    "city": "Bengaluru",
+    "experience": "Internship",
+    "posted_on": "2026-11-13",
+    "url": "https://jobs.example.com/122",
+    "fresher": true
+  },
+  {
+    "id": "J149",
+    "title": "Frontend Developer",
+    "company": "Pixel Foods",
+    "city": "Mumbai",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-13",
+    "url": "https://jobs.example.com/149",
+    "fresher": true
+  },
+  {
+    "id": "J156",
+    "title": "Data Analyst",
+    "company": "Acme Labs",
+    "city": "Pune",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-13",
+    "url": "https://jobs.example.com/156",
+    "fresher": true
+  },
+  {
+    "id": "J158",
+    "title": "Frontend Developer",
+    "company": "Acme Labs",
+    "city": "Hyderabad",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-13",
+    "url": "https://jobs.example.com/158",
+    "fresher": false
+  },
+  {
+    "id": "J200",
+    "title": "Marketing Intern",
+    "company": "Quanta AI",
+    "city": "Gurugram",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-13",
+    "url": "https://jobs.example.com/200",
+    "fresher": true
+  },
+  {
+    "id": "J204",
+    "title": "Marketing Intern",
+    "company": "Nimbus Tech",
+    "city": "Hyderabad",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-13",
+    "url": "https://jobs.example.com/204",
+    "fresher": true
+  },
+  {
+    "id": "J049",
+    "title": "Associate Product Manager",
+    "company": "Saffron Media",
+    "city": "Hyderabad",
+    "experience": "Fresher",
+    "posted_on": "2026-11-12",
+    "url": "https://jobs.example.com/49",
+    "fresher": true
+  },
+  {
+    "id": "J144",
+    "title": "Graphic Designer Intern",
+    "company": "Orbit Retail",
+    "city": "Bengaluru",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-12",
+    "url": "https://jobs.example.com/144",
+    "fresher": true
+  },
+  {
+    "id": "J150",
+    "title": "Senior Software Engineer",
+    "company": "Lotus Health",
+    "city": "Mumbai",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-12",
+    "url": "https://jobs.example.com/150",
+    "fresher": true
+  },
+  {
+    "id": "J171",
+    "title": "Software Engineer Intern",
+    "company": "Kite Finance",
+    "city": "New Delhi",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-12",
+    "url": "https://jobs.example.com/171",
+    "fresher": true
+  },
+  {
+    "id": "J280",
+    "title": "Marketing Intern",
+    "company": "Orbit Retail",
+    "city": "Gurugram",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-12",
+    "url": "https://jobs.example.com/280",
+    "fresher": true
+  },
+  {
+    "id": "J029",
+    "title": "Graphic Designer Intern",
+    "company": "Saffron Media",
+    "city": "Remote",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-11",
+    "url": "https://jobs.example.com/29",
+    "fresher": true
+  },
+  {
+    "id": "J045",
+    "title": "Associate Product Manager",
+    "company": "Saffron Media",
+    "city": "Pune",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-11",
+    "url": "https://jobs.example.com/45",
+    "fresher": true
+  },
+  {
+    "id": "J081",
+    "title": "Backend Engineer",
+    "company": "Kite Finance",
+    "city": "Pune",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-11",
+    "url": "https://jobs.example.com/81",
+    "fresher": true
+  },
+  {
+    "id": "J096",
+    "title": "Frontend Developer",
+    "company": "Nimbus Tech",
+    "city": "Gurugram",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-11",
+    "url": "https://jobs.example.com/96",
+    "fresher": true
+  },
+  {
+    "id": "J128",
+    "title": "Software Engineer Intern",
+    "company": "Saffron Media",
+    "city": "Pune",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-11",
+    "url": "https://jobs.example.com/128",
+    "fresher": true
+  },
+  {
+    "id": "J188",
+    "title": "Associate Product Manager",
+    "company": "Orbit Retail",
+    "city": "New Delhi",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-11",
+    "url": "https://jobs.example.com/188",
+    "fresher": true
+  },
+  {
+    "id": "J198",
+    "title": "Backend Engineer",
+    "company": "Acme Labs",
+    "city": "Remote",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-11",
+    "url": "https://jobs.example.com/198",
+    "fresher": true
+  },
+  {
+    "id": "J211",
+    "title": "Graphic Designer Intern",
+    "company": "Orbit Retail",
+    "city": "New Delhi",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-11",
+    "url": "https://jobs.example.com/211",
+    "fresher": true
+  },
+  {
+    "id": "J216",
+    "title": "Senior Software Engineer",
+    "company": "Lotus Health",
+    "city": "Gurugram",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-11",
+    "url": "https://jobs.example.com/216",
+    "fresher": true
+  },
+  {
+    "id": "J229",
+    "title": "Graphic Designer Intern",
+    "company": "Lotus Health",
+    "city": "Bengaluru",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-11",
+    "url": "https://jobs.example.com/229",
+    "fresher": true
+  },
+  {
+    "id": "J016",
+    "title": "Senior Software Engineer",
+    "company": "Quanta AI",
+    "city": "Mumbai",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-10",
+    "url": "https://jobs.example.com/16",
+    "fresher": true
+  },
+  {
+    "id": "J046",
+    "title": "Senior Software Engineer",
+    "company": "Quanta AI",
+    "city": "Pune",
+    "experience": "Internship",
+    "posted_on": "2026-11-10",
+    "url": "https://jobs.example.com/46",
+    "fresher": true
+  },
+  {
+    "id": "J118",
+    "title": "Sales Executive",
+    "company": "Nimbus Tech",
+    "city": "Remote",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-10",
+    "url": "https://jobs.example.com/118",
+    "fresher": true
+  },
+  {
+    "id": "J138",
+    "title": "Marketing Intern",
+    "company": "Orbit Retail",
+    "city": "Bengaluru",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-10",
+    "url": "https://jobs.example.com/138",
+    "fresher": true
+  },
+  {
+    "id": "J139",
+    "title": "Sales Executive",
+    "company": "Nimbus Tech",
+    "city": "Mumbai",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-10",
+    "url": "https://jobs.example.com/139",
+    "fresher": false
+  },
+  {
+    "id": "J219",
+    "title": "Sales Executive",
+    "company": "Nimbus Tech",
+    "city": "Bengaluru",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-10",
+    "url": "https://jobs.example.com/219",
+    "fresher": false
+  },
+  {
+    "id": "J243",
+    "title": "Sales Executive",
+    "company": "Lotus Health",
+    "city": "Gurugram",
+    "experience": "2+ years",
+    "posted_on": "2026-11-10",
+    "url": "https://jobs.example.com/243",
+    "fresher": false
+  },
+  {
+    "id": "J248",
+    "title": "Software Engineer Intern",
+    "company": "Pixel Foods",
+    "city": "Pune",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-10",
+    "url": "https://jobs.example.com/248",
+    "fresher": true
+  },
+  {
+    "id": "J003",
+    "title": "Senior Software Engineer",
+    "company": "Lotus Health",
+    "city": "Pune",
+    "experience": "Internship",
+    "posted_on": "2026-11-09",
+    "url": "https://jobs.example.com/3",
+    "fresher": true
+  },
+  {
+    "id": "J008",
+    "title": "Software Engineer Intern",
+    "company": "Kite Finance",
+    "city": "Pune",
+    "experience": "5+ years",
+    "posted_on": "2026-11-09",
+    "url": "https://jobs.example.com/8",
+    "fresher": false
+  },
+  {
+    "id": "J039",
+    "title": "Frontend Developer",
+    "company": "Orbit Retail",
+    "city": "New Delhi",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-09",
+    "url": "https://jobs.example.com/39",
+    "fresher": true
+  },
+  {
+    "id": "J052",
+    "title": "Sales Executive",
+    "company": "Orbit Retail",
+    "city": "Remote",
+    "experience": "2+ years",
+    "posted_on": "2026-11-09",
+    "url": "https://jobs.example.com/52",
+    "fresher": false
+  },
+  {
+    "id": "J102",
+    "title": "Associate Product Manager",
+    "company": "Kite Finance",
+    "city": "Remote",
+    "experience": "Internship",
+    "posted_on": "2026-11-09",
+    "url": "https://jobs.example.com/102",
+    "fresher": true
+  },
+  {
+    "id": "J106",
+    "title": "Backend Engineer",
+    "company": "Pixel Foods",
+    "city": "Gurugram",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-09",
+    "url": "https://jobs.example.com/106",
+    "fresher": true
+  },
+  {
+    "id": "J133",
+    "title": "Sales Executive",
+    "company": "Saffron Media",
+    "city": "New Delhi",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-09",
+    "url": "https://jobs.example.com/133",
+    "fresher": true
+  },
+  {
+    "id": "J155",
+    "title": "Marketing Intern",
+    "company": "Orbit Retail",
+    "city": "Remote",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-09",
+    "url": "https://jobs.example.com/155",
+    "fresher": true
+  },
+  {
+    "id": "J257",
+    "title": "Sales Executive",
+    "company": "Acme Labs",
+    "city": "New Delhi",
+    "experience": "5+ years",
+    "posted_on": "2026-11-09",
+    "url": "https://jobs.example.com/257",
+    "fresher": false
+  },
+  {
+    "id": "J058",
+    "title": "Associate Product Manager",
+    "company": "Lotus Health",
+    "city": "Pune",
+    "experience": "2+ years",
+    "posted_on": "2026-11-08",
+    "url": "https://jobs.example.com/58",
+    "fresher": false
+  },
+  {
+    "id": "J060",
+    "title": "Sales Executive",
+    "company": "Kite Finance",
+    "city": "New Delhi",
+    "experience": "Fresher",
+    "posted_on": "2026-11-08",
+    "url": "https://jobs.example.com/60",
+    "fresher": true
+  },
+  {
+    "id": "J088",
+    "title": "Data Analyst",
+    "company": "Orbit Retail",
+    "city": "Gurugram",
+    "experience": "Internship",
+    "posted_on": "2026-11-08",
+    "url": "https://jobs.example.com/88",
+    "fresher": true
+  },
+  {
+    "id": "J111",
+    "title": "Sales Executive",
+    "company": "Orbit Retail",
+    "city": "Gurugram",
+    "experience": "2+ years",
+    "posted_on": "2026-11-08",
+    "url": "https://jobs.example.com/111",
+    "fresher": false
+  },
+  {
+    "id": "J113",
+    "title": "Senior Software Engineer",
+    "company": "Quanta AI",
+    "city": "Bengaluru",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-08",
+    "url": "https://jobs.example.com/113",
+    "fresher": true
+  },
+  {
+    "id": "J163",
+    "title": "Frontend Developer",
+    "company": "Nimbus Tech",
+    "city": "New Delhi",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-08",
+    "url": "https://jobs.example.com/163",
+    "fresher": true
+  },
+  {
+    "id": "J214",
+    "title": "Marketing Intern",
+    "company": "Pixel Foods",
+    "city": "Mumbai",
+    "experience": "5+ years",
+    "posted_on": "2026-11-08",
+    "url": "https://jobs.example.com/214",
+    "fresher": false
+  },
+  {
+    "id": "J230",
+    "title": "Sales Executive",
+    "company": "Saffron Media",
+    "city": "Gurugram",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-08",
+    "url": "https://jobs.example.com/230",
+    "fresher": true
+  },
+  {
+    "id": "J054",
+    "title": "Senior Software Engineer",
+    "company": "Quanta AI",
+    "city": "Gurugram",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-07",
+    "url": "https://jobs.example.com/54",
+    "fresher": true
+  },
+  {
+    "id": "J112",
+    "title": "Frontend Developer",
+    "company": "Saffron Media",
+    "city": "Hyderabad",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-07",
+    "url": "https://jobs.example.com/112",
+    "fresher": true
+  },
+  {
+    "id": "J164",
+    "title": "Sales Executive",
+    "company": "Quanta AI",
+    "city": "Pune",
+    "experience": "5+ years",
+    "posted_on": "2026-11-07",
+    "url": "https://jobs.example.com/164",
+    "fresher": false
+  },
+  {
+    "id": "J172",
+    "title": "Software Engineer Intern",
+    "company": "Saffron Media",
+    "city": "Mumbai",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-07",
+    "url": "https://jobs.example.com/172",
+    "fresher": true
+  },
+  {
+    "id": "J193",
+    "title": "Data Analyst",
+    "company": "Kite Finance",
+    "city": "Hyderabad",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-07",
+    "url": "https://jobs.example.com/193",
+    "fresher": false
+  },
+  {
+    "id": "J221",
+    "title": "Frontend Developer",
+    "company": "Pixel Foods",
+    "city": "Bengaluru",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-07",
+    "url": "https://jobs.example.com/221",
+    "fresher": false
+  },
+  {
+    "id": "J007",
+    "title": "Marketing Intern",
+    "company": "Acme Labs",
+    "city": "New Delhi",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-06",
+    "url": "https://jobs.example.com/7",
+    "fresher": true
+  },
+  {
+    "id": "J018",
+    "title": "Data Analyst",
+    "company": "Lotus Health",
+    "city": "Pune",
+    "experience": "2+ years",
+    "posted_on": "2026-11-06",
+    "url": "https://jobs.example.com/18",
+    "fresher": false
+  },
+  {
+    "id": "J020",
+    "title": "Software Engineer Intern",
+    "company": "Nimbus Tech",
+    "city": "Gurugram",
+    "experience": "5+ years",
+    "posted_on": "2026-11-06",
+    "url": "https://jobs.example.com/20",
+    "fresher": false
+  },
+  {
+    "id": "J022",
+    "title": "Software Engineer Intern",
+    "company": "Nimbus Tech",
+    "city": "Bengaluru",
+    "experience": "Fresher",
+    "posted_on": "2026-11-06",
+    "url": "https://jobs.example.com/22",
+    "fresher": true
+  },
+  {
+    "id": "J032",
+    "title": "Associate Product Manager",
+    "company": "Kite Finance",
+    "city": "Gurugram",
+    "experience": "5+ years",
+    "posted_on": "2026-11-06",
+    "url": "https://jobs.example.com/32",
+    "fresher": false
+  },
+  {
+    "id": "J034",
+    "title": "Business Development Associate",
+    "company": "Pixel Foods",
+    "city": "Bengaluru",
+    "experience": "Fresher",
+    "posted_on": "2026-11-06",
+    "url": "https://jobs.example.com/34",
+    "fresher": true
+  },
+  {
+    "id": "J146",
+    "title": "Frontend Developer",
+    "company": "Lotus Health",
+    "city": "Remote",
+    "experience": "Internship",
+    "posted_on": "2026-11-06",
+    "url": "https://jobs.example.com/146",
+    "fresher": true
+  },
+  {
+    "id": "J168",
+    "title": "Frontend Developer",
+    "company": "Orbit Retail",
+    "city": "Pune",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-06",
+    "url": "https://jobs.example.com/168",
+    "fresher": true
+  },
+  {
+    "id": "J209",
+    "title": "Business Development Associate",
+    "company": "Nimbus Tech",
+    "city": "Pune",
+    "experience": "2+ years",
+    "posted_on": "2026-11-06",
+    "url": "https://jobs.example.com/209",
+    "fresher": false
+  },
+  {
+    "id": "J227",
+    "title": "Data Analyst",
+    "company": "Saffron Media",
+    "city": "Pune",
+    "experience": "5+ years",
+    "posted_on": "2026-11-06",
+    "url": "https://jobs.example.com/227",
+    "fresher": false
+  },
+  {
+    "id": "J263",
+    "title": "Sales Executive",
+    "company": "Orbit Retail",
+    "city": "Bengaluru",
+    "experience": "Internship",
+    "posted_on": "2026-11-06",
+    "url": "https://jobs.example.com/263",
+    "fresher": true
+  },
+  {
+    "id": "J055",
+    "title": "Senior Software Engineer",
+    "company": "Orbit Retail",
+    "city": "Mumbai",
+    "experience": "Internship",
+    "posted_on": "2026-11-05",
+    "url": "https://jobs.example.com/55",
+    "fresher": true
+  },
+  {
+    "id": "J147",
+    "title": "Business Development Associate",
+    "company": "Saffron Media",
+    "city": "Pune",
+    "experience": "Fresher",
+    "posted_on": "2026-11-05",
+    "url": "https://jobs.example.com/147",
+    "fresher": true
+  },
+  {
+    "id": "J151",
+    "title": "Frontend Developer",
+    "company": "Pixel Foods",
+    "city": "Gurugram",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-05",
+    "url": "https://jobs.example.com/151",
+    "fresher": true
+  },
+  {
+    "id": "J166",
+    "title": "Graphic Designer Intern",
+    "company": "Lotus Health",
+    "city": "New Delhi",
+    "experience": "Internship",
+    "posted_on": "2026-11-05",
+    "url": "https://jobs.example.com/166",
+    "fresher": true
+  },
+  {
+    "id": "J201",
+    "title": "Marketing Intern",
+    "company": "Quanta AI",
+    "city": "Remote",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-05",
+    "url": "https://jobs.example.com/201",
+    "fresher": true
+  },
+  {
+    "id": "J254",
+    "title": "Sales Executive",
+    "company": "Pixel Foods",
+    "city": "Mumbai",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-05",
+    "url": "https://jobs.example.com/254",
+    "fresher": true
+  },
+  {
+    "id": "J031",
+    "title": "Business Development Associate",
+    "company": "Saffron Media",
+    "city": "Bengaluru",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-04",
+    "url": "https://jobs.example.com/31",
+    "fresher": false
+  },
+  {
+    "id": "J033",
+    "title": "Backend Engineer",
+    "company": "Pixel Foods",
+    "city": "Pune",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-04",
+    "url": "https://jobs.example.com/33",
+    "fresher": true
+  },
+  {
+    "id": "J043",
+    "title": "Sales Executive",
+    "company": "Acme Labs",
+    "city": "Pune",
+    "experience": "5+ years",
+    "posted_on": "2026-11-04",
+    "url": "https://jobs.example.com/43",
+    "fresher": false
+  },
+  {
+    "id": "J084",
+    "title": "Sales Executive",
+    "company": "Kite Finance",
+    "city": "Bengaluru",
+    "experience": "2+ years",
+    "posted_on": "2026-11-04",
+    "url": "https://jobs.example.com/84",
+    "fresher": false
+  },
+  {
+    "id": "J097",
+    "title": "Data Analyst",
+    "company": "Saffron Media",
+    "city": "Gurugram",
+    "experience": "Fresher",
+    "posted_on": "2026-11-04",
+    "url": "https://jobs.example.com/97",
+    "fresher": true
+  },
+  {
+    "id": "J100",
+    "title": "Associate Product Manager",
+    "company": "Kite Finance",
+    "city": "New Delhi",
+    "experience": "0-1 years",
+    "posted_on": "2026-11-04",
+    "url": "https://jobs.example.com/100",
+    "fresher": true
+  },
+  {
+    "id": "J104",
+    "title": "Business Development Associate",
+    "company": "Nimbus Tech",
+    "city": "Gurugram",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-04",
+    "url": "https://jobs.example.com/104",
+    "fresher": true
+  },
+  {
+    "id": "J105",
+    "title": "Associate Product Manager",
+    "company": "Nimbus Tech",
+    "city": "Mumbai",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-04",
+    "url": "https://jobs.example.com/105",
+    "fresher": true
+  },
+  {
+    "id": "J121",
+    "title": "Sales Executive",
+    "company": "Kite Finance",
+    "city": "Mumbai",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-04",
+    "url": "https://jobs.example.com/121",
+    "fresher": true
+  },
+  {
+    "id": "J136",
+    "title": "Business Development Associate",
+    "company": "Quanta AI",
+    "city": "Pune",
+    "experience": "Fresher",
+    "posted_on": "2026-11-04",
+    "url": "https://jobs.example.com/136",
+    "fresher": true
+  },
+  {
+    "id": "J165",
+    "title": "Data Analyst",
+    "company": "Nimbus Tech",
+    "city": "Hyderabad",
+    "experience": "Fresher",
+    "posted_on": "2026-11-04",
+    "url": "https://jobs.example.com/165",
+    "fresher": true
+  },
+  {
+    "id": "J190",
+    "title": "Sales Executive",
+    "company": "Lotus Health",
+    "city": "Pune",
+    "experience": "Fresher",
+    "posted_on": "2026-11-04",
+    "url": "https://jobs.example.com/190",
+    "fresher": true
+  },
+  {
+    "id": "J056",
+    "title": "Data Analyst",
+    "company": "Kite Finance",
+    "city": "Mumbai",
+    "experience": "Fresher",
+    "posted_on": "2026-11-03",
+    "url": "https://jobs.example.com/56",
+    "fresher": true
+  },
+  {
+    "id": "J061",
+    "title": "Graphic Designer Intern",
+    "company": "Quanta AI",
+    "city": "Mumbai",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-03",
+    "url": "https://jobs.example.com/61",
+    "fresher": true
+  },
+  {
+    "id": "J183",
+    "title": "Graphic Designer Intern",
+    "company": "Nimbus Tech",
+    "city": "New Delhi",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-03",
+    "url": "https://jobs.example.com/183",
+    "fresher": false
+  },
+  {
+    "id": "J244",
+    "title": "Data Analyst",
+    "company": "Pixel Foods",
+    "city": "Gurugram",
+    "experience": "0-2 yrs",
+    "posted_on": "2026-11-03",
+    "url": "https://jobs.example.com/244",
+    "fresher": true
+  },
+  {
+    "id": "J265",
+    "title": "Business Development Associate",
+    "company": "Kite Finance",
+    "city": "New Delhi",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-03",
+    "url": "https://jobs.example.com/265",
+    "fresher": false
+  },
+  {
+    "id": "J123",
+    "title": "Data Analyst",
+    "company": "Lotus Health",
+    "city": "Hyderabad",
+    "experience": "5+ years",
+    "posted_on": "2026-11-02",
+    "url": "https://jobs.example.com/123",
+    "fresher": false
+  },
+  {
+    "id": "J124",
+    "title": "Senior Software Engineer",
+    "company": "Kite Finance",
+    "city": "New Delhi",
+    "experience": "Internship",
+    "posted_on": "2026-11-02",
+    "url": "https://jobs.example.com/124",
+    "fresher": true
+  },
+  {
+    "id": "J162",
+    "title": "Data Analyst",
+    "company": "Saffron Media",
+    "city": "New Delhi",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-02",
+    "url": "https://jobs.example.com/162",
+    "fresher": true
+  },
+  {
+    "id": "J178",
+    "title": "Data Analyst",
+    "company": "Kite Finance",
+    "city": "Remote",
+    "experience": "5+ years",
+    "posted_on": "2026-11-02",
+    "url": "https://jobs.example.com/178",
+    "fresher": false
+  },
+  {
+    "id": "J207",
+    "title": "Business Development Associate",
+    "company": "Lotus Health",
+    "city": "Pune",
+    "experience": "0 to 1 year",
+    "posted_on": "2026-11-02",
+    "url": "https://jobs.example.com/207",
+    "fresher": true
+  },
+  {
+    "id": "J224",
+    "title": "Business Development Associate",
+    "company": "Orbit Retail",
+    "city": "Remote",
+    "experience": "Internship",
+    "posted_on": "2026-11-02",
+    "url": "https://jobs.example.com/224",
+    "fresher": true
+  },
+  {
+    "id": "J233",
+    "title": "Backend Engineer",
+    "company": "Saffron Media",
+    "city": "New Delhi",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-02",
+    "url": "https://jobs.example.com/233",
+    "fresher": true
+  },
+  {
+    "id": "J264",
+    "title": "Frontend Developer",
+    "company": "Pixel Foods",
+    "city": "Pune",
+    "experience": "5+ years",
+    "posted_on": "2026-11-02",
+    "url": "https://jobs.example.com/264",
+    "fresher": false
+  },
+  {
+    "id": "J050",
+    "title": "Software Engineer Intern",
+    "company": "Orbit Retail",
+    "city": "Hyderabad",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-01",
+    "url": "https://jobs.example.com/50",
+    "fresher": true
+  },
+  {
+    "id": "J086",
+    "title": "Frontend Developer",
+    "company": "Acme Labs",
+    "city": "Remote",
+    "experience": "1-3 years",
+    "posted_on": "2026-11-01",
+    "url": "https://jobs.example.com/86",
+    "fresher": true
+  },
+  {
+    "id": "J169",
+    "title": "Data Analyst",
+    "company": "Kite Finance",
+    "city": "Bengaluru",
+    "experience": "Freshers welcome",
+    "posted_on": "2026-11-01",
+    "url": "https://jobs.example.com/169",
+    "fresher": true
+  },
+  {
+    "id": "J192",
+    "title": "Graphic Designer Intern",
+    "company": "Saffron Media",
+    "city": "New Delhi",
+    "experience": "3-5 years",
+    "posted_on": "2026-11-01",
+    "url": "https://jobs.example.com/192",
+    "fresher": false
+  },
+  {
+    "id": "J252",
+    "title": "Frontend Developer",
+    "company": "Quanta AI",
+    "city": "Remote",
+    "experience": "Internship",
+    "posted_on": "2026-11-01",
+    "url": "https://jobs.example.com/252",
+    "fresher": true
+  },
+  {
+    "id": "J270",
+    "title": "Business Development Associate",
+    "company": "Saffron Media",
+    "city": "New Delhi",
+    "experience": "5+ years",
+    "posted_on": "2026-11-01",
+    "url": "https://jobs.example.com/270",
+    "fresher": false
+  },
+  {
+    "id": "J274",
+    "title": "Software Engineer Intern",
+    "company": "Nimbus Tech",
+    "city": "New Delhi",
+    "experience": "Fresher",
+    "posted_on": "2026-11-01",
+    "url": "https://jobs.example.com/274",
+    "fresher": true
+  }
+]
